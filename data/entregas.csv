@@ -1,0 +1,121 @@
+id_entrega,data,rota_id,cidade_destino,veiculo,peso_kg,distancia_km,custo_combustivel,custo_pedagio,custo_total,prazo_dias,dias_reais,status
+E001,2026-01-24,R1,São Paulo,Caminhão toco,1089.0,430,700.9,78.24,779.14,2,2,No prazo
+E002,2026-01-19,R5,Juiz de Fora,Caminhão truck,210.9,184,296.24,20.82,317.06,1,1,No prazo
+E003,2026-02-23,R5,Juiz de Fora,Caminhão truck,988.2,184,349.6,23.36,372.96,1,2,Atrasada
+E004,2026-03-09,R4,Campinas,Caminhão 3/4,967.1,500,1005.0,84.68,1089.68,3,3,No prazo
+E005,2026-03-20,R3,Vitória,Caminhão toco,3405.4,520,1034.8,48.35,1083.15,3,3,No prazo
+E006,2026-01-18,R4,Campinas,Caminhão toco,3497.1,500,960.0,98.66,1058.66,3,3,No prazo
+E007,2026-01-22,R1,São Paulo,Caminhão 3/4,3265.0,430,920.2,91.04,1011.24,2,2,No prazo
+E008,2026-03-15,R4,Campinas,Caminhão toco,750.1,500,880.0,95.13,975.13,3,3,No prazo
+E009,2026-05-21,R1,São Paulo,Caminhão 3/4,2280.7,430,731.0,84.36,815.36,2,2,No prazo
+E010,2026-02-22,R5,Juiz de Fora,Caminhão toco,3552.5,184,371.68,20.81,392.49,1,3,Atrasada
+E011,2026-03-03,R4,Campinas,Caminhão 3/4,3842.1,500,945.0,96.01,1041.01,3,5,Atrasada
+E012,2026-06-15,R4,Campinas,Caminhão 3/4,1171.3,500,850.0,93.13,943.13,3,3,No prazo
+E013,2026-04-19,R5,Juiz de Fora,Caminhão truck,1571.4,184,395.6,20.41,416.01,1,1,No prazo
+E014,2026-01-05,R1,São Paulo,Caminhão 3/4,3343.4,430,774.0,77.58,851.58,2,2,No prazo
+E015,2026-05-09,R4,Campinas,Van,2882.8,500,810.0,99.08,909.08,3,3,No prazo
+E016,2026-01-10,R3,Vitória,Caminhão truck,731.6,520,806.0,50.13,856.13,3,3,No prazo
+E017,2026-02-17,R5,Juiz de Fora,Van,3666.5,184,318.32,22.61,340.93,1,1,No prazo
+E018,2026-03-25,R2,Belo Horizonte,Caminhão 3/4,2302.2,440,888.8,62.38,951.18,2,4,Atrasada
+E019,2026-01-04,R4,Campinas,Caminhão toco,3700.3,500,1025.0,88.46,1113.46,3,4,Atrasada
+E020,2026-06-16,R1,São Paulo,Van,4109.3,430,804.1,78.64,882.74,2,2,No prazo
+E021,2026-02-09,R5,Juiz de Fora,Caminhão truck,4053.2,184,388.24,23.12,411.36,1,1,No prazo
+E022,2026-04-22,R3,Vitória,Caminhão toco,1885.0,520,967.2,44.36,1011.56,3,5,Atrasada
+E023,2026-05-18,R1,São Paulo,Caminhão 3/4,2504.4,430,666.5,88.53,755.03,2,3,Atrasada
+E024,2026-03-03,R1,São Paulo,Caminhão 3/4,1227.3,430,791.2,85.67,876.87,2,2,No prazo
+E025,2026-05-16,R5,Juiz de Fora,Caminhão 3/4,3312.6,184,373.52,20.64,394.16,1,1,No prazo
+E026,2026-03-14,R4,Campinas,Caminhão truck,2004.1,500,995.0,95.19,1090.19,3,3,No prazo
+E027,2026-01-13,R1,São Paulo,Caminhão toco,3378.4,430,696.6,79.76,776.36,2,2,No prazo
+E028,2026-04-06,R2,Belo Horizonte,Caminhão toco,1986.0,440,910.8,56.73,967.53,2,2,No prazo
+E029,2026-01-02,R5,Juiz de Fora,Van,4072.3,184,388.24,23.53,411.77,1,1,No prazo
+E030,2026-04-07,R4,Campinas,Caminhão truck,3798.1,500,825.0,82.84,907.84,3,3,No prazo
+E031,2026-03-14,R4,Campinas,Caminhão truck,717.8,500,865.0,100.62,965.62,3,3,No prazo
+E032,2026-01-24,R5,Juiz de Fora,Caminhão toco,315.5,184,349.6,22.01,371.61,1,1,No prazo
+E033,2026-01-17,R2,Belo Horizonte,Van,3587.5,440,699.6,56.64,756.24,2,2,No prazo
+E034,2026-01-19,R4,Campinas,Caminhão 3/4,2465.1,500,785.0,84.31,869.31,3,3,No prazo
+E035,2026-05-11,R5,Juiz de Fora,Caminhão toco,921.5,184,364.32,20.85,385.17,1,1,No prazo
+E036,2026-04-11,R3,Vitória,Van,118.4,520,998.4,48.6,1047.0,3,4,Atrasada
+E037,2026-03-05,R5,Juiz de Fora,Caminhão toco,3709.2,184,382.72,21.43,404.15,1,1,No prazo
+E038,2026-06-10,R5,Juiz de Fora,Van,2831.6,184,345.92,23.9,369.82,1,1,No prazo
+E039,2026-03-04,R2,Belo Horizonte,Van,3138.8,440,721.6,59.29,780.89,2,4,Atrasada
+E040,2026-06-21,R2,Belo Horizonte,Caminhão toco,2162.3,440,748.0,67.06,815.06,2,4,Atrasada
+E041,2026-01-01,R3,Vitória,Caminhão toco,3257.0,520,1003.6,45.71,1049.31,3,3,No prazo
+E042,2026-06-14,R5,Juiz de Fora,Van,540.9,184,390.08,22.84,412.92,1,1,No prazo
+E043,2026-03-19,R1,São Paulo,Caminhão 3/4,1850.7,430,679.4,82.7,762.1,2,2,No prazo
+E044,2026-03-07,R1,São Paulo,Caminhão 3/4,2827.8,430,756.8,86.02,842.82,2,2,No prazo
+E045,2026-06-05,R5,Juiz de Fora,Caminhão 3/4,3642.2,184,393.76,23.37,417.13,1,1,No prazo
+E046,2026-02-24,R1,São Paulo,Caminhão toco,3303.4,430,774.0,87.89,861.89,2,2,No prazo
+E047,2026-03-06,R2,Belo Horizonte,Van,1656.1,440,690.8,61.64,752.44,2,4,Atrasada
+E048,2026-03-27,R3,Vitória,Caminhão 3/4,998.4,520,1014.0,47.03,1061.03,3,4,Atrasada
+E049,2026-03-21,R3,Vitória,Caminhão truck,2879.6,520,1071.2,46.38,1117.58,3,5,Atrasada
+E050,2026-05-09,R2,Belo Horizonte,Van,526.6,440,796.4,64.83,861.23,2,2,No prazo
+E051,2026-05-04,R5,Juiz de Fora,Caminhão truck,3786.0,184,305.44,20.0,325.44,1,1,No prazo
+E052,2026-05-22,R5,Juiz de Fora,Caminhão 3/4,1580.6,184,292.56,22.72,315.28,1,1,No prazo
+E053,2026-06-28,R3,Vitória,Van,3045.4,520,899.6,46.17,945.77,3,3,No prazo
+E054,2026-06-10,R4,Campinas,Caminhão 3/4,870.4,500,975.0,89.78,1064.78,3,3,No prazo
+E055,2026-05-19,R2,Belo Horizonte,Caminhão toco,1753.0,440,902.0,59.57,961.57,2,4,Atrasada
+E056,2026-04-15,R4,Campinas,Caminhão 3/4,2186.0,500,1015.0,100.46,1115.46,3,3,No prazo
+E057,2026-03-17,R1,São Paulo,Caminhão toco,464.8,430,911.6,80.49,992.09,2,2,No prazo
+E058,2026-02-01,R2,Belo Horizonte,Van,1088.8,440,809.6,66.34,875.94,2,4,Atrasada
+E059,2026-02-23,R5,Juiz de Fora,Caminhão truck,2116.8,184,312.8,22.69,335.49,1,2,Atrasada
+E060,2026-02-06,R4,Campinas,Caminhão truck,286.9,500,850.0,98.41,948.41,3,3,No prazo
+E061,2026-06-17,R4,Campinas,Caminhão toco,3994.2,500,1040.0,94.07,1134.07,3,3,No prazo
+E062,2026-04-27,R5,Juiz de Fora,Caminhão truck,3776.5,184,368.0,21.89,389.89,1,1,No prazo
+E063,2026-06-09,R2,Belo Horizonte,Caminhão truck,2662.2,440,752.4,56.76,809.16,2,2,No prazo
+E064,2026-03-11,R3,Vitória,Van,650.1,520,878.8,49.86,928.66,3,3,No prazo
+E065,2026-04-14,R1,São Paulo,Caminhão toco,2315.6,430,774.0,80.02,854.02,2,2,No prazo
+E066,2026-06-01,R5,Juiz de Fora,Caminhão truck,2045.2,184,390.08,21.11,411.19,1,1,No prazo
+E067,2026-05-24,R4,Campinas,Caminhão 3/4,2091.5,500,855.0,91.74,946.74,3,3,No prazo
+E068,2026-06-06,R4,Campinas,Caminhão truck,3868.5,500,1070.0,92.63,1162.63,3,3,No prazo
+E069,2026-05-22,R5,Juiz de Fora,Van,425.9,184,333.04,23.61,356.65,1,1,No prazo
+E070,2026-04-11,R3,Vitória,Caminhão 3/4,1953.4,520,910.0,51.64,961.64,3,5,Atrasada
+E071,2026-01-16,R3,Vitória,Van,3166.0,520,821.6,52.34,873.94,3,4,Atrasada
+E072,2026-01-08,R1,São Paulo,Caminhão 3/4,3537.6,430,825.6,80.56,906.16,2,2,No prazo
+E073,2026-05-07,R1,São Paulo,Caminhão truck,2961.8,430,864.3,79.35,943.65,2,2,No prazo
+E074,2026-02-10,R1,São Paulo,Van,2464.2,430,907.3,86.29,993.59,2,2,No prazo
+E075,2026-04-23,R4,Campinas,Caminhão 3/4,393.1,500,980.0,94.34,1074.34,3,5,Atrasada
+E076,2026-01-26,R5,Juiz de Fora,Van,1510.5,184,333.04,21.43,354.47,1,1,No prazo
+E077,2026-01-28,R3,Vitória,Caminhão truck,3468.0,520,837.2,52.42,889.62,3,3,No prazo
+E078,2026-06-05,R4,Campinas,Caminhão truck,805.7,500,930.0,94.77,1024.77,3,3,No prazo
+E079,2026-04-15,R5,Juiz de Fora,Caminhão truck,3482.0,184,351.44,21.22,372.66,1,1,No prazo
+E080,2026-03-15,R1,São Paulo,Caminhão 3/4,3172.0,430,812.7,87.86,900.56,2,2,No prazo
+E081,2026-03-06,R4,Campinas,Caminhão truck,953.9,500,1015.0,89.06,1104.06,3,3,No prazo
+E082,2026-05-01,R3,Vitória,Caminhão 3/4,432.7,520,1029.6,47.89,1077.49,3,3,No prazo
+E083,2026-06-23,R4,Campinas,Caminhão truck,1926.5,500,780.0,88.21,868.21,3,3,No prazo
+E084,2026-03-22,R2,Belo Horizonte,Caminhão toco,2029.8,440,822.8,61.08,883.88,2,2,No prazo
+E085,2026-03-23,R3,Vitória,Caminhão truck,1196.2,520,884.0,44.36,928.36,3,4,Atrasada
+E086,2026-06-06,R5,Juiz de Fora,Caminhão 3/4,971.5,184,338.56,22.99,361.55,1,1,No prazo
+E087,2026-05-10,R5,Juiz de Fora,Van,3510.4,184,318.32,21.39,339.71,1,1,No prazo
+E088,2026-02-09,R5,Juiz de Fora,Van,4094.1,184,345.92,22.87,368.79,1,1,No prazo
+E089,2026-01-28,R4,Campinas,Van,2445.1,500,915.0,90.9,1005.9,3,4,Atrasada
+E090,2026-04-04,R3,Vitória,Van,1730.9,520,826.8,49.24,876.04,3,4,Atrasada
+E091,2026-03-03,R5,Juiz de Fora,Caminhão 3/4,568.0,184,369.84,22.47,392.31,1,1,No prazo
+E092,2026-05-13,R2,Belo Horizonte,Caminhão truck,3823.0,440,761.2,63.1,824.3,2,2,No prazo
+E093,2026-05-02,R5,Juiz de Fora,Van,3984.1,184,307.28,20.73,328.01,1,1,No prazo
+E094,2026-02-06,R2,Belo Horizonte,Van,724.9,440,792.0,64.35,856.35,2,2,No prazo
+E095,2026-02-10,R1,São Paulo,Caminhão toco,2976.3,430,782.6,88.19,870.79,2,2,No prazo
+E096,2026-06-26,R5,Juiz de Fora,Caminhão 3/4,1831.6,184,345.92,22.65,368.57,1,1,No prazo
+E097,2026-01-02,R2,Belo Horizonte,Caminhão 3/4,3345.6,440,840.4,66.02,906.42,2,2,No prazo
+E098,2026-01-15,R4,Campinas,Caminhão toco,2962.9,500,1060.0,92.01,1152.01,3,3,No prazo
+E099,2026-05-02,R1,São Paulo,Caminhão truck,3106.3,430,821.3,76.94,898.24,2,2,No prazo
+E100,2026-05-01,R5,Juiz de Fora,Caminhão toco,2454.1,184,369.84,20.57,390.41,1,1,No prazo
+E101,2026-03-06,R4,Campinas,Caminhão truck,2695.3,500,925.0,84.48,1009.48,3,3,No prazo
+E102,2026-03-22,R3,Vitória,Van,3613.9,520,910.0,49.86,959.86,3,5,Atrasada
+E103,2026-01-15,R5,Juiz de Fora,Van,1375.8,184,320.16,24.07,344.23,1,1,No prazo
+E104,2026-01-22,R5,Juiz de Fora,Caminhão truck,1782.6,184,305.44,21.39,326.83,1,1,No prazo
+E105,2026-01-07,R4,Campinas,Caminhão toco,2342.8,500,1055.0,90.86,1145.86,3,3,No prazo
+E106,2026-01-21,R1,São Paulo,Caminhão 3/4,3004.3,430,748.2,76.73,824.93,2,2,No prazo
+E107,2026-01-15,R2,Belo Horizonte,Van,2748.6,440,721.6,67.36,788.96,2,2,No prazo
+E108,2026-04-27,R3,Vitória,Caminhão truck,4118.6,520,884.0,48.49,932.49,3,3,No prazo
+E109,2026-05-24,R5,Juiz de Fora,Caminhão 3/4,3639.8,184,316.48,23.28,339.76,1,1,No prazo
+E110,2026-03-27,R5,Juiz de Fora,Van,1245.3,184,318.32,22.38,340.7,1,1,No prazo
+E111,2026-02-15,R4,Campinas,Caminhão truck,1501.9,500,940.0,92.8,1032.8,3,3,No prazo
+E112,2026-02-23,R3,Vitória,Caminhão 3/4,2435.8,520,878.8,50.65,929.45,3,5,Atrasada
+E113,2026-04-22,R4,Campinas,Caminhão 3/4,2120.8,500,785.0,92.04,877.04,3,3,No prazo
+E114,2026-04-04,R1,São Paulo,Caminhão truck,143.2,430,705.2,91.31,796.51,2,2,No prazo
+E115,2026-04-26,R1,São Paulo,Caminhão toco,1474.9,430,847.1,87.55,934.65,2,2,No prazo
+E116,2026-04-11,R5,Juiz de Fora,Caminhão truck,3674.2,184,288.88,20.1,308.98,1,1,No prazo
+E117,2026-02-24,R3,Vitória,Van,1868.0,520,837.2,49.28,886.48,3,3,No prazo
+E118,2026-02-23,R4,Campinas,Caminhão toco,3802.1,500,790.0,97.45,887.45,3,3,No prazo
+E119,2026-04-05,R3,Vitória,Caminhão 3/4,2268.4,520,982.8,50.81,1033.61,3,4,Atrasada
+E120,2026-04-20,R5,Juiz de Fora,Caminhão 3/4,2130.4,184,349.6,20.82,370.42,1,1,No prazo

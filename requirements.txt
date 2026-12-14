@@ -1,0 +1,3 @@
+# Só para o MODO REAL (conta Google Cloud própria).
+# O modo demo (--demo) usa apenas a biblioteca padrão do Python.
+google-cloud-bigquery>=3.0
